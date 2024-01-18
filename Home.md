@@ -1,6 +1,6 @@
 Welcome to the uniform-data-set-dotnet-web wiki!
 
-## Comparison of [UDS 3 to UDS 4](UDS 3 VS UDS 4)
+## Comparison of [UDS 3 to UDS 4](UDS-3-VS-UDS-4)
 | Form | UDS 3 | UDS 4 additions | UDS 4 deletions |
 | ---- | ----- | --------------- | --------------- |
 | A1  |     |     | 6  |
