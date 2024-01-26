@@ -141,6 +141,7 @@ INCNTTIM
 INMEMWORS
 INMEMTROUB
 INMEMTEN
+
 Variables Deleted from UDS 4 (present in UDS 3):
 
 INBIRMO
@@ -158,6 +159,7 @@ INRATERX
 INEDUC
 INVISITS
 INCALLS
+
 Variables that Remained the Same (present in both UDS 3 and UDS 4):
 
 INRELTO
