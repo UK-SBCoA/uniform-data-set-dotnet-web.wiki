@@ -131,9 +131,39 @@ A2
 - The UDS3-A2 form primarily focuses on the co-participant's demographics, including birth month and year, sex, ethnicity, race, education level, and relationship to the subject. It also inquires about how long the co-participant has known the subject, living arrangements, and the frequency of in-person and telephone contact.
 - In contrast, the UDS4-A2 form emphasizes the co-participant's assessment of the participant's memory and cognitive health. It includes questions about the relationship duration, living arrangements, frequency and duration of contact, and the co-participant’s reliability. Moreover, it asks about the co-participant's perception of the participant's memory, frequency of memory issues, and a comparative assessment of the participant's memory compared to 10 years ago.
 - These differences highlight a shift from gathering basic demographic data in UDS3 to a more focused evaluation of the participant's cognitive health from the perspective of someone close to them in UDS4.
-- 3 added variables
-- 1-2 modified variables
-- 8 variable deletions 
+
+Variables Added in UDS 4 (not in UDS 3):
+
+INCNTMOD
+INCNTMDX
+INCNTFRQ
+INCNTTIM
+INMEMWORS
+INMEMTROUB
+INMEMTEN
+Variables Deleted from UDS 4 (present in UDS 3):
+
+INBIRMO
+INBIRYR
+INSEX
+INHISP
+INHISPOR
+INHISPOX
+INRACE
+INRACEX
+INRASEC
+INRASECX
+INRATER
+INRATERX
+INEDUC
+INVISITS
+INCALLS
+Variables that Remained the Same (present in both UDS 3 and UDS 4):
+
+INRELTO
+INKNOWN
+INLIVWTH
+INRELY
 
 A3
 - The UDS3 Form A3 primarily focuses on capturing detailed information about the participant's family history, including medical and psychiatric conditions of biological parents, siblings, and children. It asks for birth years, ages at death, primary and secondary diagnoses, method of evaluation, and age of onset for each family member.
