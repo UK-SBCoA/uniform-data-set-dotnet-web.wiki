@@ -231,13 +231,129 @@ B9
 - Levy body disease section removed 
 
 C2
-- Addition of New Questions in UDS4:
-    - In Section 9, new items 9b (Total story units recalled paraphrase scoring), 9c (Delay time), and 9d (Cue “boy” needed) were added​​.
-    - In Section 6 (Number Span Test: Backward), item 6b (Longest span backward) was added​​.
-    - In Section 3 (Craft Story 21 Recall), item 3b (Total story units recalled paraphrase scoring) was added​​.
-    - In Section 11 (Verbal Fluency: Phonemic Test), items 11g (TOTAL number of correct F-words and L-words), 11h (TOTAL number of F-word and L-word repetition errors), and 11i (TOTAL number of non-F/L words and rule violation errors) were added​​.
-    - In Section 1 (Montreal Cognitive Assessment), additional items were added, including 1a to 1bb​​.
-    - In Section 13 (Rey Auditory Verbal Learning), items 13b (Intrusions), 13c (Delay time), 13e (Recognition — Total correct), and 13f (Recognition — Total false positive) were added​​.
-    - In Section 10 (Benson Complex Figure Recall), item 10b (Recognized original stimulus from among four options?) was added​​.
-- Removal of Questions from UDS3:
-    - In UDS3, Section 12 (Verbal Fluency: Phonemic Test) included items 12a to 12d, which focused on F-words​​. These items were modified or replaced in UDS4 with a broader range of questions, as mentioned above in the additions.
+
+Variables Added in UDS 4 (Present in UDS 4 but not in UDS 3):
+
+UDSBENTC
+UDSBENTD
+UDSBENRS
+DIGFORCT
+DIGFORSL
+DIGBACCT
+DIGBACLS
+MOCAORDT
+MOCAORMO
+MOCAORYR
+MOCAORDY
+MOCAORPL
+MOCAORCT
+REY1REC
+REY1INT
+REY2REC
+REY2INT
+REY3REC
+REY3INT
+REY4REC
+REY4INT
+REY5REC
+REY5INT
+REYBREC
+REYBINT
+REY6REC
+REY6INT
+REYDREC
+REYDINT
+REYDTI
+REYMETHOD
+REYTCOR
+REYFPOS
+CERAD1REC
+CERAD1READ
+CERAD1INT
+CERAD2REC
+CERAD2READ
+CERAD2INT
+CERAD3REC
+CERAD3READ
+CERAD3INT
+CERADDTI
+CERADJ6REC
+CERADJ6INT
+CERADJ7YES
+CERADJ7NO
+MINTTOTS
+MINTTOTW
+MINTSCNG
+MINTSCNC
+MINTPCNG
+MINTPCNC
+COGSTAT
+RESPVAL
+RESPHEAR
+RESPDIST
+RESPINTR
+RESPDISN
+RESPFATG
+RESPEMOT
+RESPASST
+RESPOTH
+RESPOTHX
+
+Variables Deleted in UDS 4 (Present in UDS 3 but not in UDS 4):
+
+None
+
+Variables That Remain (Common to Both UDS 3 and UDS 4):
+
+MOCACOMP
+MOCAREAS
+MOCALOC
+MOCALAN
+MOCALANX
+MOCAVIS
+MOCAHEAR
+MOCATOTS
+MOCATRAI
+MOCACUBE
+MOCACLOC
+MOCACLON
+MOCACLOH
+MOCANAMI
+MOCAREGI
+MOCADIGI
+MOCALETT
+MOCASER7
+MOCAREPE
+MOCAFLUE
+MOCAABST
+MOCARECN
+MOCARECC
+MOCARECR
+UDSVERFC
+UDSVERFN
+UDSVERNF
+UDSVERLC
+UDSVERLR
+UDSVERLN
+UDSVERTN
+UDSVERTE
+UDSVERTI
+NPSYCLOC
+NPSYLAN
+NPSYLANX
+CRAFTVRS
+CRAFTURS
+UDSBENTC
+DIGFORCT
+DIGFORSL
+DIGBACCT
+DIGBACLS
+ANIMALS
+VEG
+TRAILA
+TRAILARR
+TRAILALI
+TRAILB
+TRAILBRR
+TRAILBLI
+COGSTAT
