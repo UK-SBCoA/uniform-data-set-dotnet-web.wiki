@@ -112,6 +112,70 @@
 - Social connections, activities, and environment
 - Experiences with the healthcare system
 - Experiences of Discrimination 
+| New Variables |
+|---------------|
+| OWNSCAR       |
+| TRSPACCESS    |
+| TRANSPROB     |
+| TRANSWORRY    |
+| TRSPLONGER    |
+| TRSPMED       |
+| INCOMEYR      |
+| FINSATIS      |
+| BILLPAY       |
+| FINUPSET      |
+| EATLESS       |
+| EATLESSYR     |
+| LESSMEDS      |
+| LESSMEDSYR    |
+| COMPCOMM      |
+| COMPUSA       |
+| FAMCOMP       |
+| GUARDEDU      |
+| GUARDREL      |
+| GUARDRELX     |
+| GUARD2EDU     |
+| GUARD2REL     |
+| GUARD2RELX    |
+| EMPTINESS     |
+| MISSPEOPLE    |
+| FRIENDS       |
+| ABANDONED     |
+| CLOSEFRND     |
+| PARENTCOMM    |
+| CHILDCOMM     |
+| FRIENDCOMM    |
+| PARTICIPATE   |
+| SAFEHOME      |
+| SAFECOMM      |
+| DELAYMED      |
+| SCRIPTPROB    |
+| MISSEDFUP     |
+| DOCADVICE     |
+| HEALTHACC     |
+| LESSCOURT     |
+| POORSERV      |
+| NOTSMART      |
+| ACTAFRAID     |
+| THREATENED    |
+| POORMEDTRT    |
+| EXPANCEST     |
+| EXPGENDER     |
+| EXPRACE       |
+| EXPAGE        |
+| EXPRELIG      |
+| EXPHEIGHT     |
+| EXPWEIGHT     |
+| EXPAPPEAR     |
+| EXPSEXORN     |
+| EXPEDUCINC    |
+| EXPDISAB      |
+| EXPSKIN       |
+| EXPOTHER      |
+| EXPNOTAPP     |
+| EXPNOANS      |
+| EXPSTRS       |
+
 
 # A2
 - The UDS3-A2 form primarily focuses on the co-participant's demographics, including birth month and year, sex, ethnicity, race, education level, and relationship to the subject. It also inquires about how long the co-participant has known the subject, living arrangements, and the frequency of in-person and telephone contact.
