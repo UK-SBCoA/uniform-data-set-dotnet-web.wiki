@@ -199,9 +199,7 @@
 
 
 # A3
-- The UDS3 Form A3 primarily focuses on capturing detailed information about the participant's family history, including medical and psychiatric conditions of biological parents, siblings, and children. It asks for birth years, ages at death, primary and secondary diagnoses, method of evaluation, and age of onset for each family member.
-- In contrast, UDS4 Form A3 has a similar structure but includes updates and modifications in the diagnostic categories and evaluation methods. It also emphasizes detailed diagnostic information and may incorporate updated medical and psychiatric terminologies or criteria reflecting advancements in the understanding of neurological conditions.
-- 7 question deletions
+- UDS4 Form A3 has a similar structure but includes updates and modifications in the diagnostic categories and evaluation methods. It also emphasizes detailed diagnostic information and may incorporate updated medical and psychiatric terminologies or criteria reflecting advancements in the understanding of neurological conditions.
 - Only sections for Biological parents, Full siblings, and Biological children remain 
 
 # A4
