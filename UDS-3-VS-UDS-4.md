@@ -1,124 +1,110 @@
-A1
+# A1
 - More options for ethnicity and race, gender Identity, sexual orientation 
 - Sections asses for US Armed Forces, memory, ADI (Area Deprivation Index), and Occupation 
 
-Variables Added in UDS4:
+| Variables that Remained the Same | Variables Added in UDSv4 | Variables Deleted from UDSv3 |
+|----------------------------------|--------------------------|------------------------------|
+| BIRTHMO                          | CHLDHDCTRY               | REASON                       |
+| BIRTHYR                          | RACEWHITE                | LEARNED                      |
+| SEX                              | ETHGERMAN                | PRESTAT                      |
+| HANDED                           | ETHIRISH                 | PRESPART                     |
+| EDUC                             | ETHENGLISH               | HISPANIC                     |
+| MARISTAT                         | ETHITALIAN               | HISPOR                       |
+| LIVSITUA                         | ETHPOLISH                | HISPORX                      |
+| RESIDENC                         | ETHFRENCH                | RACE                         |
+| ZIP                              | ETHWHIOTH                | RACEX                        |
+| SOURCENW                         | ETHWHIOTHX               | RACESEC                      |
+| REFERSC                          | ETHISPANIC               | RACESECX                     |
+|                                  | ETHMEXICAN               | RACETER                      |
+|                                  | ETHPUERTO                | RACETERX                     |
+|                                  | ETHCUBAN                 | PRIMLANG                     |
+|                                  | ETHSALVA                 | PRIMLANX                     |
+|                                  | ETHDOMIN                 | INDEPEND                     |
+|                                  | ETHCOLOM                 |                              |
+|                                  | ETHHISOTH                |                              |
+|                                  | ETHHISOTHX               |                              |
+|                                  | RACEBLACK                |                              |
+|                                  | ETHAFAMER                |                              |
+|                                  | ETHJAMAICA               |                              |
+|                                  | ETHHAITIAN               |                              |
+|                                  | ETHNIGERIA               |                              |
+|                                  | ETHETHIOP                |                              |
+|                                  | ETHSOMALI                |                              |
+|                                  | ETHBLKOTH                |                              |
+|                                  | ETHBLKOTHX               |                              |
+|                                  | RACEASIAN                |                              |
+|                                  | ETHCHINESE               |                              |
+|                                  | ETHFILIP                 |                              |
+|                                  | ETHINDIA                 |                              |
+|                                  | ETHVIETNAM               |                              |
+|                                  | ETHKOREAN                |                              |
+|                                  | ETHJAPAN                 |                              |
+|                                  | ETHASNOTH                |                              |
+|                                  | ETHASNOTHX               |                              |
+|                                  | RACEAIAN                 |                              |
+|                                  | RACEAIANX                |                              |
+|                                  | RACEMENA                 |                              |
+|                                  | ETHLEBANON               |                              |
+|                                  | ETHIRAN                  |                              |
+|                                  | ETHEGYPT                 |                              |
+|                                  | ETHSYRIA                 |                              |
+|                                  | ETHMOROCCO               |                              |
+|                                  | ETHISRAEL                |                              |
+|                                  | ETHMENAOTH               |                              |
+|                                  | ETHMENAOTX               |                              |
+|                                  | RACENHPI                 |                              |
+|                                  | ETHHAWAII                |                              |
+|                                  | ETHSAMOAN                |                              |
+|                                  | ETHCHAMOR                |                              |
+|                                  | ETHTONGAN                |                              |
+|                                  | ETHFIJIAN                |                              |
+|                                  | ETHMARSHAL               |                              |
+|                                  | ETHNHPIOTH               |                              |
+|                                  | ETHNHPIOTX               |                              |
+|                                  | RACEUNKN                 |                              |
+|                                  | GENMAN                   |                              |
+|                                  | GENWOMAN                 |                              |
+|                                  | GENTRMAN                 |                              |
+|                                  | GENTRWOMAN               |                              |
+|                                  | GENNONBI                 |                              |
+|                                  | GENTWOSPIR               |                              |
+|                                  | GENOTH                   |                              |
+|                                  | GENOTHX                  |                              |
+|                                  | GENDKN                   |                              |
+|                                  | GENNOANS                 |                              |
+|                                  | BIRTHSEX                 |                              |
+|                                  | INTERSEX                 |                              |
+|                                  | SEXORNGAY                |                              |
+|                                  | SEXORNHET                |                              |
+|                                  | SEXORNBI                 |                              |
+|                                  | SEXORNTWOS               |                              |
+|                                  | SEXORNOTH                |                              |
+|                                  | SEXORNOTHX               |                              |
+|                                  | SEXORNDNK                |                              |
+|                                  | SEXORNNOAN               |                              |
+|                                  | PREDOMLAN                |                              |
+|                                  | PREDOMLANX               |                              |
+|                                  | LVLEDUC                  |                              |
+|                                  | SERVED                   |                              |
+|                                  | MEDVA                    |                              |
+|                                  | EXRTIME                  |                              |
+|                                  | MEMWORS                  |                              |
+|                                  | MEMTROUB                 |                              |
+|                                  | MEMTEN                   |                              |
+|                                  | ADISTATE                 |                              |
+|                                  | ADINAT                   |                              |
+|                                  | PRIOCC                   |                              |
+|                                  | REFERSCX                 |                              |
+|                                  | REFLEARNED               |                              |
+|                                  | REFCTRSOCX               |                              |
+|                                  | REFCTRREGX               |                              |
+|                                  | REFOTHWEBX               |                              |
+|                                  | REFOTHMEDX               |                              |
+|                                  | REFOTHREGX               |                              |
+|                                  | REFOTHX                  |  
 
-CHLDHDCTRY
-RACEWHITE
-ETHGERMAN
-ETHIRISH
-ETHENGLISH
-ETHITALIAN
-ETHPOLISH
-ETHFRENCH
-ETHWHIOTH
-ETHWHIOTHX
-ETHISPANIC
-ETHMEXICAN
-ETHPUERTO
-ETHCUBAN
-ETHSALVA
-ETHDOMIN
-ETHCOLOM
-ETHHISOTH
-ETHHISOTHX
-RACEBLACK
-ETHAFAMER
-ETHJAMAICA
-ETHHAITIAN
-ETHNIGERIA
-ETHETHIOP
-ETHSOMALI
-ETHBLKOTH
-ETHBLKOTHX
-RACEASIAN
-ETHCHINESE
-ETHFILIP
-ETHINDIA
-ETHVIETNAM
-ETHKOREAN
-ETHJAPAN
-ETHASNOTH
-ETHASNOTHX
-RACEAIAN
-RACEAIANX
-RACEMENA
-ETHLEBANON
-ETHIRAN
-ETHEGYPT
-ETHSYRIA
-ETHMOROCCO
-ETHISRAEL
-ETHMENAOTH
-ETHMENAOTX
-RACENHPI
-ETHHAWAII
-ETHSAMOAN
-ETHCHAMOR
-ETHTONGAN
-ETHFIJIAN
-ETHMARSHAL
-ETHNHPIOTH
-ETHNHPIOTX
-RACEUNKN
-GENMAN
-GENWOMAN
-GENTRMAN
-GENTRWOMAN
-GENNONBI
-GENTWOSPIR
-GENOTH
-GENOTHX
-GENDKN
-GENNOANS
-BIRTHSEX
-INTERSEX
-SEXORNGAY
-SEXORNHET
-SEXORNBI
-SEXORNTWOS
-SEXORNOTH
-SEXORNOTHX
-SEXORNDNK
-SEXORNNOAN
-PREDOMLAN
-PREDOMLANX
-LVLEDUC
-SERVED
-MEDVA
-EXRTIME
-MEMWORS
-MEMTROUB
-MEMTEN
-ADISTATE
-ADINAT
-PRIOCC
-REFERSCX
-REFLEARNED
-REFCTRSOCX
-REFCTRREGX
-REFOTHWEBX
-REFOTHMEDX
-REFOTHREGX
-REFOTHX
 
-Variables Deleted from UDS3:
-
-REASON
-LEARNED
-PRESTAT
-PRESPART
-HISPOR
-HISPORX
-RACEX
-RACESEC
-RACESECX
-RACETER
-RACETERX
-PRIMLANX
-
-A1a 
+# A1a 
 - entirely new form used to help understand how certain experiences affect health
 - 45 new variables 
 - Section on transportation 
@@ -127,7 +113,7 @@ A1a
 - Experiences with the healthcare system
 - Experiences of Discrimination 
 
-A2
+# A2
 - The UDS3-A2 form primarily focuses on the co-participant's demographics, including birth month and year, sex, ethnicity, race, education level, and relationship to the subject. It also inquires about how long the co-participant has known the subject, living arrangements, and the frequency of in-person and telephone contact.
 - In contrast, the UDS4-A2 form emphasizes the co-participant's assessment of the participant's memory and cognitive health. It includes questions about the relationship duration, living arrangements, frequency and duration of contact, and the co-participant’s reliability. Moreover, it asks about the co-participant's perception of the participant's memory, frequency of memory issues, and a comparative assessment of the participant's memory compared to 10 years ago.
 - These differences highlight a shift from gathering basic demographic data in UDS3 to a more focused evaluation of the participant's cognitive health from the perspective of someone close to them in UDS4.
@@ -151,13 +137,13 @@ A2
 |                                  |                          | INCALLS                      |
 
 
-A3
+# A3
 - The UDS3 Form A3 primarily focuses on capturing detailed information about the participant's family history, including medical and psychiatric conditions of biological parents, siblings, and children. It asks for birth years, ages at death, primary and secondary diagnoses, method of evaluation, and age of onset for each family member.
 - In contrast, UDS4 Form A3 has a similar structure but includes updates and modifications in the diagnostic categories and evaluation methods. It also emphasizes detailed diagnostic information and may incorporate updated medical and psychiatric terminologies or criteria reflecting advancements in the understanding of neurological conditions.
 - 7 question deletions
 - Only sections for Biological parents, Full siblings, and Biological children remain 
 
-A4
+# A4
 - Now split into A4 Participant Medication and A4a Ad-Specific Drug Treatment 
 - A4 has predominantly remained the same with the exception of using RXNorm code instead of DrugID and the addition and deletion of a few medications.
 - Medication options added: apixaban, citalopram, diclofenac, sildenafil
@@ -165,11 +151,11 @@ A4
 - OTC options added: biotin, turmeric
 - OTC options removed: psyllium, pyroxidine 
 
-A4a
+# A4a
 - Entirely new form 
 - This form is to be used to record treatments known to significantly impact Alzheimer disease and related dementias (ADRD) biomarkers, whether received as part of clinical care or a clinical trial
 
-A5-D2
+# A5-D2
 - A5 and D2 now share the same form 
 - Cigarette smoking section remains the same except questions are ordered differently.
 - Alcohol use: 1 Variable is added and two are modified to account for past 12 months instead of 3 
@@ -181,32 +167,32 @@ A5-D2
 - Psychiatric conditions: 5 variable additions mostly related to anxiety. 
 - Menstrual and reproductive health: new section, 11 added variables
 
-B1
+# B1
 - B1 in UDS4 combines B1 and B1a from UDS3
 - Removes 8 variables including questions on vision and hearing comprehension.
 - Includes measurements of waist and hip circumference as well as blood pressure for both arms.
 
-B3
+# B3
 - New form 
 - 27 variables
 
-B4
+# B4
 - Appears to be unchanged
 
-B5
+# B5
 - Appears to be unchanged
 
-B6
+# B6
 - Appears to be unchanged
 
-B7
+# B7
 - Appears to be unchanged
 
-B8
+# B8
 - Significant changes were made to this form.
 - Overall structural change with a majority of variables modified, added and removed.
 
-B9
+# B9
 - Section 1 – Declines in function: 5 variables added 
 - Section 2 – Cognitive impairment: 1 variable removed 
 - Section 3 – Behavioral changes: 12 additional variables added. More options have been added to questions from UDS3. 
@@ -214,7 +200,7 @@ B9
 - Section 5 – Overall course of decline and predominant domain: remains the same 
 - Levy body disease section removed 
 
-C2
+# C2
 
 Variables Added in UDS 4 (Present in UDS 4 but not in UDS 3):
 
