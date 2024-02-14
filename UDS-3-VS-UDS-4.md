@@ -374,7 +374,66 @@
 
 # B3
 - New form 
-- 27 variables
+
+| New Variables in UDS V4 |
+|--------------------------|
+| PDNORMAL                 |
+| SPEECH                   |
+| SPEECHX                  |
+| FACEXP                   |
+| FACEXPX                  |
+| TRESTFAC                 |
+| TRESTFAX                 |
+| TRESTRHD                 |
+| TRESTRHX                 |
+| TRESTLHD                 |
+| TRESTLHX                 |
+| TRESTRFT                 |
+| TRESTRFX                 |
+| TRESTLFT                 |
+| TRESTLFX                 |
+| TRACTRHD                 |
+| TRACTRHX                 |
+| TRACTLHD                 |
+| TRACTLHX                 |
+| RIGDNECK                 |
+| RIGDNEX                  |
+| RIGDUPRT                 |
+| RIGDUPRX                 |
+| RIGDUPLF                 |
+| RIGDUPLX                 |
+| RIGDLORT                 |
+| RIGDLORX                 |
+| RIGDLOLF                 |
+| RIGDLOLX                 |
+| TAPSRT                   |
+| TAPSRTX                  |
+| TAPSLF                   |
+| TAPSLFX                  |
+| HANDMOVR                 |
+| HANDMVRX                 |
+| HANDMOVL                 |
+| HANDMVLX                 |
+| HANDALTR                 |
+| HANDATRX                 |
+| HANDALTL                 |
+| HANDATLX                 |
+| LEGRT                    |
+| LEGRTX                   |
+| LEGLF                    |
+| LEGLFX                   |
+| ARISING                  |
+| ARISINGX                 |
+| POSTURE                  |
+| POSTUREX                 |
+| GAIT                     |
+| GAITX                    |
+| POSSTAB                  |
+| POSSTABX                 |
+| BRADYKIN                 |
+| BRADYKIX                 |
+| TOTALUPDRS               |
+
 
 # B4
 - Appears to be unchanged
