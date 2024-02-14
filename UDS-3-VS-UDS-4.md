@@ -206,11 +206,16 @@
 
 # A4
 - Now split into A4 Participant Medication and A4a Ad-Specific Drug Treatment 
-- A4 has predominantly remained the same with the exception of using RXNorm code instead of DrugID and the addition and deletion of a few medications.
-- Medication options added: apixaban, citalopram, diclofenac, sildenafil
-- Medication options removed: conjugate estrogens, digoxin
-- OTC options added: biotin, turmeric
-- OTC options removed: psyllium, pyroxidine 
+- A4 has predominantly remained the same with the exception of using **RXNorm** code instead of **DrugID** and the addition and deletion of a few medications.
+
+| Options Added                  | Options Removed            |
+|--------------------------------|----------------------------|
+| **Medication:** apixaban       | **Medication:** conjugate estrogens |
+| **Medication:** citalopram     | **Medication:** digoxin    |
+| **Medication:** diclofenac     | **OTC:** psyllium          |
+| **Medication:** sildenafil     | **OTC:** pyroxidine        |
+| **OTC:** biotin                |                            |
+| **OTC:** turmeric              |                            |
 
 # A4a
 - Entirely new form 
