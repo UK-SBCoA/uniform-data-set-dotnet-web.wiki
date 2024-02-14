@@ -355,8 +355,22 @@
 
 # B1
 - B1 in UDS4 combines B1 and B1a from UDS3
-- Removes 8 variables including questions on vision and hearing comprehension.
-- Includes measurements of waist and hip circumference as well as blood pressure for both arms.
+
+| Variables that Remained the Same | Variables Added in UDSv4 | Variables Deleted from UDSv3 |
+|----------------------------------|--------------------------|------------------------------|
+| HEIGHT                           | WAIST1                   | BPSYS                        |
+| WEIGHT                           | WAIST2                   | BPDIAS                       |
+| HRATE                            | HIP1                     | VISION                       |
+|                                  | HIP2                     | VISCORR                      |
+|                                  | BPSYSL1                  | VISWCORR                     |
+|                                  | BPDIASL1                 | HEARING                      |
+|                                  | BPSYSL2                  | HEARAID                      |
+|                                  | BPDIASL2                 | HEARWAID                     |
+|                                  | BPSYSR1                  |                              |
+|                                  | BPDIASR1                 |                              |
+|                                  | BPSYSR2                  |                              |
+|                                  | BPDIASR2                 |                              |
+
 
 # B3
 - New form 
