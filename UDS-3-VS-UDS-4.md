@@ -215,6 +215,7 @@
 # A4a
 - Entirely new form 
 - This form is to be used to record treatments known to significantly impact Alzheimer disease and related dementias (ADRD) biomarkers, whether received as part of clinical care or a clinical trial
+
 | New Variables |
 |---------------|
 | TRTBIOMARK    |
