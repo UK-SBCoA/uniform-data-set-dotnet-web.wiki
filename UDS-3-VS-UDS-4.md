@@ -106,12 +106,8 @@
 
 # A1a 
 - entirely new form used to help understand how certain experiences affect health
-- 45 new variables 
-- Section on transportation 
-- Section on financial security 
-- Social connections, activities, and environment
-- Experiences with the healthcare system
-- Experiences of Discrimination 
+- Section on transportation, financial security,Social connections, activities, and environment
+- Experiences with the healthcare system, Experiences of Discrimination 
 
 | New Variables |
 |---------------|
