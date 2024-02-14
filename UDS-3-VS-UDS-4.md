@@ -112,6 +112,7 @@
 - Social connections, activities, and environment
 - Experiences with the healthcare system
 - Experiences of Discrimination 
+
 | New Variables |
 |---------------|
 | OWNSCAR       |
