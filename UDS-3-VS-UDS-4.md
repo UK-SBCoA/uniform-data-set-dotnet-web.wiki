@@ -586,3 +586,88 @@ TRAILB
 TRAILBRR
 TRAILBLI
 COGSTAT
+
+# C2T
+- Adds Video-assisted conference and Some combination of the two for modality of communication.
+- Verbal learning test can be either Rey AVLT or CERAD
+- Besides the verbal learning test options both versions share the same sections and are very similar in how they are conducted.
+
+Variables that Remained the Same | Variables Added in UDSv4 | Variables Deleted from UDSv3
+-- | -- | --
+MOCACOMP | FRMDATEC2C2T | PACKET
+MOCAREAS | INITIALSC2C2T | FORMID
+MOCALAN | LANGC2C2T | FORMVER
+MOCALANX | MODEC2C2T | ADCID
+MOCAHEAR | RMREASC2C2T | PTID
+MOCBTOTS | RMMODEC2C2T | VISITMO
+MOCADIGI | VERBALTEST | VISITDAY
+MOCALETT | REYBREC | VISITYR
+MOCASER7 | REYBINT | VISITNUM
+MOCAREPE | CERAD1REC | INITIALS
+MOCAFLUE | CERAD1INT | MODCOMM
+MOCAABST | CERAD2REC | REYTCOR
+MOCARECN | CERAD2INT | REYFPOS
+MOCARECC | CERAD3REC | DIGFORCT
+MOCARECR | CERAD3INT | DIGFORSL
+MOCAORDT | CERADDTI | DIGBACCT
+MOCAORMO | CERADJ6REC | DIGBACLS
+MOCAORYR | CERADJ6INT |  
+MOCAORDY | CERADJ7YES |  
+MOCAORPL | CERADJ7NO |  
+MOCAORCT | REYDTI |  
+NPSYLAN |   |  
+NPSYLANX |   |  
+CRAFTVRS |   |  
+CRAFTURS |   |  
+REY1REC |   |  
+REY1INT |   |  
+REY2REC |   |  
+REY2INT |   |  
+REY3REC |   |  
+REY3INT |   |  
+REY4REC |   |  
+REY4INT |   |  
+REY5REC |   |  
+REY5INT |   |  
+REY6REC |   |  
+REY6INT |   |  
+OTRAILA |   |  
+OTRLARR |   |  
+OTRLALI |   |  
+OTRAILB |   |  
+OTRLBRR |   |  
+OTRLBLI |   |  
+CRAFTDVR |   |  
+CRAFTDRE |   |  
+CRAFTDTI |   |  
+CRAFTCUE |   |  
+ANIMALS |   |  
+VEG |   |  
+UDSVERFC |   |  
+UDSVERFN |   |  
+UDSVERNF |   |  
+UDSVERLC |   |  
+UDSVERLR |   |  
+UDSVERLN |   |  
+UDSVERTN |   |  
+UDSVERTE |   |  
+UDSVERTI |   |  
+REYDREC |   |  
+REYDINT |   |  
+REYTCOR |   |  
+REYFPOS |   |  
+VNTTOTW |   |  
+VNTPCNC |   |  
+COGSTAT |   |  
+RESPVAL |   |  
+RESPHEAR |   |  
+RESPDIST |   |  
+RESPINTR |   |  
+RESPDISN |   |  
+RESPFATG |   |  
+RESPEMOT |   |  
+RESPASST |   |  
+RESPOTH |   |  
+RESPOTHX |   |  
+
+# Z1 will not be included in v4
