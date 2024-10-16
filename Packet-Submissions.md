@@ -1,7 +1,8 @@
 After all forms are finalized (pass validation according to specifications) then the visit can be finalized. All the data bundled up from a visit is referred to as a "packet."
 
 ## Visit/packet statuses
-|-----|----|
+| Status | Description |
+| ----- |---- |
 | Pending | Since last form change, no attempts have been made to finalize |
 | Finalized | Finalized entire packet since last form finalization |
 | Submitted | Submitted at least once, pending error checks from the latest submission |
