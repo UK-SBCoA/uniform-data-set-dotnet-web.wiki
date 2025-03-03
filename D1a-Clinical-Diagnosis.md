@@ -9,3 +9,13 @@ Question 2 `NORMCOG = 1` leads to Questions 2a and 2b, so it is essentially the 
 1. Question 2a. `SCD = 0`
 2. Question 2b. `SCDDXCONF = 0`
 3. Question 2b. `SCDDXCONF = 1`
+
+|   |  |   |   |   |
+|----|----|----|----|----|
+|NORMCOG. |=1   |.   |.   |.   |
+|  |  |END FORM HERE  |  |  |
+|NORMCOG  |=0  |  |  |  |
+
+
+# Reference
+* [NACC D1a Error Checks](https://github.com/naccdata/uniform-data-set/blob/main/forms/uds/d1a/form_d1a_ivp_error_checks_mc.csv)
