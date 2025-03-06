@@ -15,7 +15,7 @@ Question 2 `NORMCOG = 1` leads to Questions 2a and 2b, so it is essentially the 
 |NORMCOG  |=0  |  |  |  |
 
 # UDS4 flow with validation
-![D1a UDS4 flow](https://github.com/user-attachments/assets/7bb95b11-57f3-4a16-abef-ab6050cb2196)
+![D1a UDS4 flow](https://github.com/user-attachments/assets/52499427-0ad4-4cd7-b39b-2953dc88a8b6)
 
 # Reference
 * [NACC D1a Error Checks](https://github.com/naccdata/uniform-data-set/blob/main/forms/uds/d1a/form_d1a_ivp_error_checks_mc.csv)
