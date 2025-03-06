@@ -14,7 +14,7 @@ Question 2 `NORMCOG = 1` leads to Questions 2a and 2b, so it is essentially the 
 |  |  |END FORM HERE  |  |  |
 |NORMCOG  |=0  |  |  |  |
 
-# UDS4 flow with validation
+# UDS4 flow
 ![D1a UDS4 flow](https://github.com/user-attachments/assets/52499427-0ad4-4cd7-b39b-2953dc88a8b6)
 
 # Reference
