@@ -21,7 +21,32 @@ Question 2 `NORMCOG = 1` leads to Questions 2a and 2b, so it is essentially the 
 
 | | |
 |----|----|
-| If (MCICRITFUN=1 and MCICRITCLN != 1 and MCICRITIMP != 1) then IMPNOMCI must equal 0 | ![Screenshot 2025-03-20 at 11 06 03 AM](https://github.com/user-attachments/assets/e7fed377-a7af-444a-9495-551fdb9fbbe2) |
+| 
+// only MCICRITFUN is checked
+If (MCICRITCLN != 1 and MCICRITIMP != 1 and MCICRITFUN=1) then IMPNOMCI must equal 0 | ![Screenshot 2025-03-20 at 11 06 03 AM](https://github.com/user-attachments/assets/e7fed377-a7af-444a-9495-551fdb9fbbe2) |
+| // all are checked
+Else if (MCICRITCLN=1 and MCICRITIMP = 1 and MCICRITFUN=1) then Q5 is disabled | ![Screenshot 2025-03-20 at 11 02 57 AM](https://github.com/user-attachments/assets/13e3fb5f-5475-4216-a62c-df0468995903) |
+| 
+// some other combinations are checked
+Else if (
+(MCICRITCLN=1 and MCICRITIMP != 1 and MCICRITFUN != 1) 
+or (MCICRITCLN != 1 and MCICRITIMP=1 and MCICRITFUN != 1) 
+or (MCICRITCLN=1 and MCICRITIMP=1 and MCICRITFUN != 1) 
+or (MCICRITCLN != 1 and MCICRITIMP=1 and MCICRITFUN=1) 
+or (MCICRITCLN=1 and MCICRITIMP != 1 and MCICRITFUN=1)) 
+then IMPNOMCI should equal 1 | One example ![Screenshot 2025-03-20 at 11 04 24 AM](https://github.com/user-attachments/assets/bdccd7f6-b2f7-4c68-b61e-c1966ad6a947) |
+| 
+```
+Else // nothing is checked in Q4 
+{
+If (IMPNOMCIFU=1 or IMPNOMCICG=1 or IMPNOMCLCD=1 or IMPNOMCIO=1) then IMPNOMCI should equal 1
+Else IMPNOMCI should equal 0
+}
+``` | |
+
+
+
+
 
 
 
