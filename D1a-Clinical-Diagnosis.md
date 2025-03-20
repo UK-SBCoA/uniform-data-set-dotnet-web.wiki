@@ -8,12 +8,6 @@ Question 2 `NORMCOG = 1` leads to Questions 2a and 2b, so it is essentially the 
 2. Question 2b. `SCDDXCONF = 0`
 3. Question 2b. `SCDDXCONF = 1`
 
-|   |  |   |   |   |
-|----|----|----|----|----|
-|NORMCOG. |=1   |.   |.   |.   |
-|  |  |END FORM HERE  |  |  |
-|NORMCOG  |=0  |  |  |  |
-
 # UDS4 flow
 ![D1a UDS4 flow](https://github.com/user-attachments/assets/52499427-0ad4-4cd7-b39b-2953dc88a8b6)
 
@@ -34,15 +28,13 @@ or (MCICRITCLN != 1 and MCICRITIMP=1 and MCICRITFUN != 1)
 or (MCICRITCLN=1 and MCICRITIMP=1 and MCICRITFUN != 1) 
 or (MCICRITCLN != 1 and MCICRITIMP=1 and MCICRITFUN=1) 
 or (MCICRITCLN=1 and MCICRITIMP != 1 and MCICRITFUN=1)) 
-then IMPNOMCI should equal 1 | One example ![Screenshot 2025-03-20 at 11 04 24 AM](https://github.com/user-attachments/assets/bdccd7f6-b2f7-4c68-b61e-c1966ad6a947) |
-| 
-```
+then IMPNOMCI should equal 1 | One example ![Screenshot 2025-03-20 at 11 04 24 AM](https://github.com/user-attachments/assets/bdccd7f6-b2f7-4c68-b61e-c1966ad6a947) | | 
+
 Else // nothing is checked in Q4 
 {
 If (IMPNOMCIFU=1 or IMPNOMCICG=1 or IMPNOMCLCD=1 or IMPNOMCIO=1) then IMPNOMCI should equal 1
 Else IMPNOMCI should equal 0
-}
-``` | |
+} | |
 
 
 
