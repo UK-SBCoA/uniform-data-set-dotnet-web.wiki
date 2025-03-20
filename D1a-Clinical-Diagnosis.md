@@ -19,6 +19,7 @@ Question 2 `NORMCOG = 1` leads to Questions 2a and 2b, so it is essentially the 
 
 ## Questions 4 and 5 permutations
 
+| | |
 |----|----|
 | If (MCICRITFUN=1 and MCICRITCLN != 1 and MCICRITIMP != 1) then IMPNOMCI must equal 0 | ![Screenshot 2025-03-20 at 11 06 03 AM](https://github.com/user-attachments/assets/e7fed377-a7af-444a-9495-551fdb9fbbe2) |
 
