@@ -29,9 +29,10 @@ Statuses can be changed in a variety of ways:
 ([UDS.Net.Forms.Model.PageModels.FormPageModel](https://github.com/UK-SBCoA/uniform-data-set-dotnet-web/blob/edee7c728a9f18eeed842b7e003cc832d4af5b20/src/UDS.Net.Forms/Models/PageModels/FormPageModel.cs#L116))
 
 ```
-            if (!visit.TryUpdateStatus(PacketStatus.Pending))
-            {
-                ModelState.AddModelError($"{BaseForm.GetType().Name}.Status", $"Form cannot be modified because packet is in {visit.Status.ToString()} status.");
-            }
+if (!visit.TryUpdateStatus(PacketStatus.Pending))
+{
+     ModelState.AddModelError($"{BaseForm.GetType().Name}.Status", $"Form cannot be modified because packet is in {visit.Status.ToString()} status.");
+}
 ```
+![Screenshot 2025-03-28 at 7 56 35 AM](https://github.com/user-attachments/assets/30eb0d64-25a9-4cd8-96cc-63af222bb042)
 
