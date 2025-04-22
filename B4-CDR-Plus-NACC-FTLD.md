@@ -1,3 +1,6 @@
+## CDR Scoring Rules
+Documentation for the CDR Scoring rules can be seen from the [Knight Alzheimer Disease Research Center](https://knightadrc.wustl.edu/professionals-clinicians/cdr-dementia-staging-instrument/cdr-scoring-rules/)
+
 ## Calculation test cases
 Each of the test cases below are categories of results expected by radio button selections in SECTION 1: CDR DEMENTIA STAGING INSTRUMENT. Each category has a list of scenarios based on the values of radio selections.
 
