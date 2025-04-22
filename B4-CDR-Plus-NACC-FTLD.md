@@ -1,10 +1,7 @@
-# CDR Scoring
-
+## Calculation test cases
 [CDR Dementia Staging Instrument calculator](https://naccdata.org/data-collection/tools-calculators/cdr) to view the NACC online CDR calculator
 
-## Calculation rules
-
-#### Initial Test Cases
+### Initial Test Cases
 * 3 categories are 1 or higher, m= 0.5., then CDR = 1
 * if M = 0.5, CDR has to be either 1 or 0.5
 * If M = 1 or greater, CDR cannot be 0; in this circumstance, CDR = 0.5 when the majority of secondary categories are 0.
