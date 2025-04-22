@@ -18,7 +18,7 @@ All cases can be viewed on the [CDR Dementia Staging Instrument calculator](http
 * 3 or more categories on a side, 2 other categories on the opposite side. CDR = M
 
 ### Tie Rule Cases
-*  When there is a tie and on both sides of M, CDR = the the side closest to M (e.g., if two secondary categories = 3, and another two secondary categories = 0.5, then CDR = M)
+*  When there is a tie and on both sides of M without any categories being 0, CDR = the the side closest to M (e.g., if two secondary categories = 3, and another two secondary categories = 0.5, then CDR = M)
 *  When only one or two secondary categories are given the same score as M, CDR = M as long as no more than two secondary categories are on either side of M
 
 ![image](https://github.com/user-attachments/assets/20041b4d-2e32-4458-98c8-6ba357eaea02)
