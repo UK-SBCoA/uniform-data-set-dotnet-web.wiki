@@ -1,6 +1,8 @@
 ## Calculation test cases
 [CDR Dementia Staging Instrument calculator](https://naccdata.org/data-collection/tools-calculators/cdr) to view the NACC online CDR calculator
 
+> M in the test cases refers to the first row, "Memory". This is a special row that plays a primary role in the test cases and is referred to individually, as other rows (questions 2 - 6) are referred to as "Categories".
+
 ### Initial Test Cases
 * 3 categories are 1 or higher, m= 0.5., then CDR = 1
 * if M = 0.5, CDR has to be either 1 or 0.5
