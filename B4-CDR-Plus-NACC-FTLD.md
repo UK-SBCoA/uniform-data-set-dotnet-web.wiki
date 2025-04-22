@@ -1,0 +1,23 @@
+# CDR Scoring
+
+[CDR Dementia Staging Instrument calculator](https://naccdata.org/data-collection/tools-calculators/cdr) to view the NACC online CDR calculator
+
+## Calculation rules
+
+#### Initial Test Cases
+* 3 categories are 1 or higher, m= 0.5., then CDR = 1
+* if M = 0.5, CDR has to be either 1 or 0.5
+* If M = 1 or greater, CDR cannot be 0; in this circumstance, CDR = 0.5 when the majority of secondary categories are 0.
+* CDR = M if at least three secondary categories are given the same score as M
+* If M = 0, then CDR = 0 (no other categories chosen)
+
+### Majority Tule Test Cases
+* case1: 3 or more categories on greater (right )side of M, CDR = categories
+*  case2: 3 or more categories on lesser (left) side of M, CDR = categories
+*  case3: 3 or more categories on a side, 2 other categories on the opposite side. CDR = M
+
+### Tie Rule Cases
+*  When there is a tie and on both sides of M, CDR = the the side closest to M (e.g., if two secondary categories = 3, and another two secondary categories = 0.5, then CDR = M)
+*  When only one or two secondary categories are given the same score as M, CDR = M as long as no more than two secondary categories are on either side of M
+
+![image](https://github.com/user-attachments/assets/20041b4d-2e32-4458-98c8-6ba357eaea02)
