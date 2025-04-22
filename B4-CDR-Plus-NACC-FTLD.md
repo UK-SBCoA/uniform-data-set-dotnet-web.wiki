@@ -1,5 +1,5 @@
 ## Calculation test cases
-[CDR Dementia Staging Instrument calculator](https://naccdata.org/data-collection/tools-calculators/cdr) to view the NACC online CDR calculator
+Each of the test cases below are categories of results expected by radio button selections in SECTION 1: CDR DEMENTIA STAGING INSTRUMENT. All cases can be viewed on the [CDR Dementia Staging Instrument calculator](https://naccdata.org/data-collection/tools-calculators/cdr)
 
 > M in the test cases refers to the first row, "Memory". This is a special row that plays a primary role in the test cases and is referred to individually, as other rows (questions 2 - 6) are referred to as "Categories".
 
