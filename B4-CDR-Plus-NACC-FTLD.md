@@ -6,7 +6,7 @@
 * if M = 0.5, CDR has to be either 1 or 0.5
 * If M = 1 or greater, CDR cannot be 0; in this circumstance, CDR = 0.5 when the majority of secondary categories are 0.
 * CDR = M if at least three secondary categories are given the same score as M
-* If M = 0, then CDR = 0 (no other categories chosen)
+* If M and all other categories = 0, then CDR = 0
 
 ### Majority Tule Test Cases
 * case1: 3 or more categories on greater (right )side of M, CDR = categories
