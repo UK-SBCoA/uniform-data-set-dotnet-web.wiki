@@ -11,9 +11,9 @@ Each of the test cases below are categories of results expected by radio button 
 * If M and all other categories = 0, then CDR = 0
 
 ### Majority Tule Test Cases
-* case1: 3 or more categories on greater (right )side of M, CDR = categories
-*  case2: 3 or more categories on lesser (left) side of M, CDR = categories
-*  case3: 3 or more categories on a side, 2 other categories on the opposite side. CDR = M
+* 3 or more categories on greater (right )side of M, CDR = categories
+* 3 or more categories on lesser (left) side of M, CDR = categories
+* 3 or more categories on a side, 2 other categories on the opposite side. CDR = M
 
 ### Tie Rule Cases
 *  When there is a tie and on both sides of M, CDR = the the side closest to M (e.g., if two secondary categories = 3, and another two secondary categories = 0.5, then CDR = M)
