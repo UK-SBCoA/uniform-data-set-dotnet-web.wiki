@@ -4,6 +4,9 @@ The values included in the submission error
 
 <img width="1201" height="560" alt="Image" src="https://github.com/user-attachments/assets/a7a80ff4-3a19-40d6-8a89-d2f58e80aa35" />
 
+<img width="985" height="582" alt="Screenshot 2025-07-25 at 9 52 36 AM" src="https://github.com/user-attachments/assets/523df502-3638-4a47-9623-bf510d2c708f" />
+
+
 ### MINTSCNC validation rule
 > MINTSCNC validation rule:
 if q16c. mintscng (mint number semantic cues given) is > 0 then q16d. mintscnc (mint correct with semantic cue) must be less than or equal to q16c. mintscng (mint number semantic cues given)
