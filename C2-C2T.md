@@ -40,3 +40,26 @@ Functions similarly to the MINTSCNC validation rule with different input targets
   - [ ] Adjust validation to check if MINTSCNG is >= 1 before validating
 - [ ] Implement the MINTTOTS validation rule
 - [ ] Implement the MINTPCNG validation rule 
+
+
+# Should be addressed before work on card can be done
+
+There is an issue I spoke about with Josh that may be worth discussing further
+
+### Ambiguity for MINTSCNC and MINTPCNC values
+
+<img width="990" height="300" alt="Image" src="https://github.com/user-attachments/assets/68945f06-7588-42ed-8816-4b270ebc340a" />
+
+
+## MINTSCNC ambiguity 
+Right now, NACC validation rules are expecting 16d to be either 88 or 0 when 16c is 0. RIght now there is no reference in the NACC documentation as to when 16d should be 0 or 88, and the data shows these values used interchangeably in our database.
+
+The issue here is that putting 88 activates further validation and forces values, so there are implications for putting 88 that 0 does not have.
+> IF Q16a. MINTTOTS (MINT total) is between 0 and 32 and Q16d. MINTSCNC (MINT correct with semantic cue) =88, then Q16a. MINTTOTS must = Q16b. MINTTOTW
+
+Josh and Justin have discussed this issue before. They agree that they are unsure when 0 or 88 should be used over one another when 16c is 0. They've agreed that it makes sense for 16d to have to be 88 when 16c is 0, but that is not what NACC has listed in validation. Josh reached out to NACC for further information. 
+
+In our database 16d is both 0 and 88 between different finalized forms when 16c is 0. There does not seem to be any further context as to why one is chosen over the other from the data end or the documentation.
+
+## 16d and 16f validation assumption
+There are no rules that state that MINTSCNC cannot be higher than MINTSCNG when MINTSCNG is 0. Should we assume this to be the case, or follow only what is stated in the rules? 
