@@ -1,6 +1,6 @@
 # MINT validation rules
 
-<img width="780" height="1072" alt="Drawing 2" src="https://github.com/user-attachments/assets/5faf1459-dd26-4df0-b2dc-83fcd05bdf8e" />
+[MINT validation.pdf](https://github.com/user-attachments/files/21514409/MINT.validation.pdf)
 
 ## NACC validation ruling
 
