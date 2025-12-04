@@ -2,7 +2,7 @@
 
 NOTE: _Node.js is required for this installation. To verify that Node.js is installed on your machine, you can run the command 'node -v'_
 
-Npm (node package manager) dependencies can view by running `npm install` in the command line
+Npm (node package manager) dependencies can be viewed by running `npm install` in the command line
 
 **Tailwind Install Steps:**
 
