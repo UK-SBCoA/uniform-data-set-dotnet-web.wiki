@@ -2,9 +2,13 @@
 
 NOTE: _Node.js is required for this installation. To verify that Node.js is installed on your machine, you can run the command 'node -v'_
 
+Npm (node package manager) dependencies can view by running `npm install` in the command line
+
 **Tailwind Install Steps:**
 
-* Install Tailwind CSS via the npm command 'npm install tailwindcss @tailwindcss/cli'
+* Install Tailwind CSS via the npm command `npm install tailwindcss @tailwindcss/cli`
+
+* This project also uses the tailwind/forms plugin so you will need to have it installed. The command `npm install -D @tailwindcss/forms` will install the plugin
 
 * Create a .css file named 'tailwind.css' in the directory `lib/tailwindcss/`.
 
